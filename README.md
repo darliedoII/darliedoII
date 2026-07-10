@@ -6,6 +6,7 @@
 ![k](https://i.imgur.com/Jzftik4.gif)
 
 ***
+
 <p align="center">💤</p>
 
 <p align="right">         𝓐  .  𝓡 ;</p>
@@ -14,10 +15,10 @@
 
 ![tanya](https://i.imgur.com/fZGmAhC.jpeg)
    ༄        [新𝒃𝒐𝒐𝒌](https://stainedbutflawless.atabook.org/)
-   
-***
 
 <p align="center"> /•᷅‎‎•᷄\੭ </p>
+
+***
 
 <p align="center"> ୧‿̩͙ ˖︵ ꕀ⠀ ♱⠀ ꕀ ︵˖ ‿̩͙୨ </p>
 
