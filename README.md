@@ -5,7 +5,7 @@
 
 <p align="center">ʷⁱˡˡ ᶠᵒˡˡᵒʷ ᵇᵃᶜᵏ ⁱⁿ </p>
 
-.    .    . [@starfrightening](https://github.com/starfrightening)
+.    .    . [@sᴛᴀʀғʀɪɢʜᴛᴇɴɪɴɢ](https://github.com/starfrightening)
 
 ![k](https://i.imgur.com/Jzftik4.gif)
 
