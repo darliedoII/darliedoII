@@ -13,7 +13,7 @@
 <p align="right">𝑰𝒕 𝒘𝒂𝒔𝒏'𝒕 𝒂 𝒎𝒊𝒔𝒕𝒂𝒌𝒆, 𝑷𝒂𝒖𝒍.</p>
 <p align="right">𝑰 𝒂𝒎 𝒈𝒐𝒊𝒏𝒈 𝒕𝒐 𝒕𝒂𝒌𝒆 𝒚𝒐𝒖 𝒉𝒐𝒎𝒆 𝒘𝒊𝒕𝒉 𝒎𝒆, 𝒆𝒗𝒆𝒏 𝒊𝒇 𝒊𝒕 𝒎𝒆𝒂𝒏𝒔 𝒕𝒆𝒂𝒓𝒊𝒏𝒈 𝒐𝒇𝒇 𝒂𝒏 𝒂𝒓𝒎 𝒐𝒓 𝒂 𝒍𝒆𝒈 𝒇𝒊𝒓𝒔𝒕. 𑁍ࠬܓ </p>
 
-![tanya](https://i.imgur.com/fZGmAhC.jpeg)
+![rimbaud](https://i.imgur.com/elCjN1y.jpeg)
    ༄        [新𝒃𝒐𝒐𝒌](https://stainedbutflawless.atabook.org/)
 
 <p align="center"> /•᷅‎‎•᷄\੭ </p>
