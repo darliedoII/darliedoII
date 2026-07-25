@@ -18,7 +18,7 @@
 <p align="right">𝑰 𝒂𝒎 𝒈𝒐𝒊𝒏𝒈 𝒕𝒐 𝒕𝒂𝒌𝒆 𝒚𝒐𝒖 𝒉𝒐𝒎𝒆 𝒘𝒊𝒕𝒉 𝒎𝒆, 𝒆𝒗𝒆𝒏 𝒊𝒇 𝒊𝒕 𝒎𝒆𝒂𝒏𝒔 𝒕𝒆𝒂𝒓𝒊𝒏𝒈 𝒐𝒇𝒇 𝒂𝒏 𝒂𝒓𝒎 𝒐𝒓 𝒂 𝒍𝒆𝒈 𝒇𝒊𝒓𝒔𝒕. 𑁍ࠬܓ </p>
 
 ![rimbaud](https://i.imgur.com/elCjN1y.jpeg)
-   ༄        [新𝒃𝒐𝒐𝒌](https://stainedbutflawless.atabook.org/)   〃   [s⍴᥆𝗍і𝖿ᥡ](https://open.spotify.com/user/31qps5uxka6awz6aevu72l5b6esu?si=fdjIkCtHTvufdMCKb-iK_g&utm_source=copy-link)
+   ༄        [新𝒃𝒐𝒐𝒌](https://stainedbutflawless.atabook.org/)   〃   [s⍴᥆𝗍і𝖿ᥡ](https://open.spotify.com/user/31qps5uxka6awz6aevu72l5b6esu?si=fdjIkCtHTvufdMCKb-iK_g&utm_source=copy-link)   〃   [𝖿m](https://www.last.fm/user/starsfxrw0rth) 
 
 <p align="center"> /•᷅‎‎•᷄\੭ </p>
 
