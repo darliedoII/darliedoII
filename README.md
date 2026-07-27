@@ -3,9 +3,7 @@
 <p align="center">༄  𝖈*𝖍 𝖊𝖓𝖈  </p>
 <p align="center">ᴵ ᵐⁱᵍʰᵗ ⁿᵒᵗ ᵗᵃˡᵏ ᵐᵘᶜʰ </p>
 
-<p align="center">ʷⁱˡˡ ᶠᵒˡˡᵒʷ ᵇᵃᶜᵏ ⁱⁿ </p>
-
-.    .    . [@sᴛᴀʀғʀɪɢʜᴛᴇɴɪɴɢ](https://github.com/starfrightening)
+<p align="center">.    .    . </p>
 
 ![k](https://i.imgur.com/Jzftik4.gif)
 
