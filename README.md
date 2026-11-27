@@ -1,3 +1,5 @@
+# i've been on semi-hiatus but i am coming back soon and probably do a redesign on everythibg
+
 ![borderup](https://i.imgur.com/stHboff.png)
 
 <p align="center">༄  𝖈*𝖍 𝖊𝖓𝖈  </p>
